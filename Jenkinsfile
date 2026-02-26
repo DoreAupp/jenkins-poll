@@ -4,15 +4,19 @@ pipeline {
     stages {
         stage('Build') {
             steps {
-                echo 'Building the project...'
-                sh 'ls -la'
+                echo 'GitHub Project Building Completed'
             }
         }
 
         stage('Test') {
             steps {
-                echo 'Running tests...'
-                sh 'echo Test Successful'
+                echo 'GitHub All Test Passed'
+            }
+        }
+
+        stage('Deploy') {
+            steps {
+                echo 'GitHub Deployment Done'
             }
         }
     }
